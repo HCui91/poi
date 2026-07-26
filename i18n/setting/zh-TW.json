@@ -81,6 +81,7 @@
   "Disable Hardware Acceleration": "禁用硬體加速",
   "Limit max FPS": "限制最大 FPS",
   "Limit": "限制",
+  "Enable FPS Hack (Smooth animation at native refresh rate)": "啟用 FPS Hack（以原生更新率播放流暢動畫）",
   "Editing DMM Cookie Region Flag": "設定 DMM 地區 Cookie",
   "Bypass Google login restriction": "繞過谷歌登入限制（不建議使用，請自擔風險！）",
   "Prevent DMM Network Change Popup": "遮蔽 DMM 網路變更警告",

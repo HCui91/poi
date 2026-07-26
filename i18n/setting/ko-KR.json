@@ -81,6 +81,7 @@
   "Disable Hardware Acceleration": "하드웨어 가속 비활성화",
   "Limit max FPS": "최대 FPS 제한",
   "Limit": "제한",
+  "Enable FPS Hack (Smooth animation at native refresh rate)": "FPS Hack 활성화 (기본 재생률로 부드러운 애니메이션)",
   "Editing DMM Cookie Region Flag": "DMM 지역 쿠키 설정",
   "Bypass Google login restriction": "Bypass Google login restriction (It's not recommended. Use it on your own risk!)",
   "Prevent DMM Network Change Popup": "DMM 네트워크 변경 알림을 막기",

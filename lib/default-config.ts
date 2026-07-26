@@ -35,6 +35,7 @@ interface PoiMisc {
   cache: Cache
   trustedCerts: string[]
   untrustedCerts?: string[]
+  enableFpsHack: boolean
   pinminimap: boolean
   arm64TranslationWarningDismissedVersion: string
   language?: string
@@ -294,6 +295,7 @@ const defaultConfig: Config = {
         enabled: false,
         value: 60,
       },
+      enableFpsHack: false,
       safemode: false,
       shortcut: true,
       disablenetworkalert: false,

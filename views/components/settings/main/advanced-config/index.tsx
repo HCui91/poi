@@ -16,6 +16,11 @@ const SWITCHES = [
     defaultValue: false,
   },
   {
+    label: 'Enable FPS Hack (Smooth animation at native refresh rate)',
+    configName: 'poi.misc.enableFpsHack',
+    defaultValue: false,
+  },
+  {
     label: 'Editing DMM Cookie Region Flag',
     configName: 'poi.misc.dmmcookie',
     defaultValue: false,

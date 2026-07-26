@@ -97,6 +97,7 @@
   "Disable Hardware Acceleration": "Disable Hardware Acceleration",
   "Limit max FPS": "Limit max FPS",
   "Limit": "Limit",
+  "Enable FPS Hack (Smooth animation at native refresh rate)": "Enable FPS Hack (Smooth animation at native refresh rate)",
   "Prevent DMM Network Change Popup": "Prevent DMM Network Change Popup",
   "Show network status in notification bar": "Show network status in notification bar",
   "Create shortcut on startup (Notification may not be working without shortcut)": "Create shortcut on startup (Notification may not be working without shortcut)",

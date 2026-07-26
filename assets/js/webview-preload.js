@@ -86,5 +86,7 @@ installInMainWorld('resource-hack', installResourceHack)
 installInMainWorld('page-align', installPageAlign)
 installInMainWorld('capture-page', installCapturePage)
 installInMainWorld('disable-tab', installDisableTab)
-installInMainWorld('fps-hack', installFpsHack)
+if (config.get('poi.misc.enableFpsHack', false)) {
+  installInMainWorld('fps-hack', installFpsHack)
+}
 installInMainWorld('page-hooks', installPageHooks)
