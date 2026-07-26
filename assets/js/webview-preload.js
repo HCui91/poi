@@ -15,6 +15,7 @@ const { installDisableTab } = require('./disable-tab')
 const { installPageAlign } = require('./page-align')
 const { createResourceResolver, installResourceHack } = require('./resource-hack')
 const { installXhrHack } = require('./xhr-hack')
+const { installFpsHack } = require('./fps-hack')
 
 const toRequestInfo = (pathname, responseURL) => [undefined, pathname, responseURL]
 
@@ -85,4 +86,5 @@ installInMainWorld('resource-hack', installResourceHack)
 installInMainWorld('page-align', installPageAlign)
 installInMainWorld('capture-page', installCapturePage)
 installInMainWorld('disable-tab', installDisableTab)
+installInMainWorld('fps-hack', installFpsHack)
 installInMainWorld('page-hooks', installPageHooks)
